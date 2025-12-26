@@ -1,0 +1,81 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-color: rgb(42, 36, 83);
+    color: white;
+}
+.project_section{
+    text-align: center;
+    padding: 100px;
+}
+.container{
+    display: flex;
+    justify-content: center;
+    gap :40px;
+    margin-top: 10px;
+}
+.project_section h2{
+    font-size: 40px;
+    padding: 20px 0;
+}
+.left_section p{
+    font-size: 22px;
+    font-style: italic;
+}
+.left_section .hidden_number{
+    font-size: 30px;
+    padding: 25px 0;
+}
+.left_section input{
+    border: none;
+    background-color: rgb(42, 36, 83);
+    border-radius: 10px;
+    border: 1px solid white;
+    color: white;
+    padding: 10px 20px;
+    font-size: 20px;
+    width: 200px;
+}
+.left_section .buttons{
+    padding: 20px 0;
+}
+.left_section .submit,
+.left_section .again{
+    border: none;
+    padding: 10px 30px;
+    font-size: 17px;
+    border-radius: 10px;
+    cursor: pointer;
+    margin: 0 10px;
+    border: 1px solid white;
+    transform: all 0.3s;
+}
+.left_section .submit:hover {
+    background-color: rgb(42, 36, 83);
+    color: white;
+}
+ .left_section .again{
+    background-color: rgb(42, 36, 83);;
+    color: white;
+}
+.left_section .again:hover{
+    background-color: white;
+    color: rgb(42, 36, 83);
+}
+.left_section .message{
+    padding-bottom: 20px;
+    font-size: 20px;
+}
+.right_section {
+    background-color: white;
+    color: rgb(42, 36, 83);;
+    height: 120px;
+    width: 180px;
+    padding-top: 20px;
+}
+.right_section h5{
+    font-size: 27px;
+    padding: 10px;
+}
